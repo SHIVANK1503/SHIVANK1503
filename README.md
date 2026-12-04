@@ -34,7 +34,7 @@
 <p>
 <img src="https://img.shields.io/github/followers/SHIVANK1503?style=flat&logo=github&label=Followers&color=7b2ff7" alt="followers" /><br/>
 <img src="https://img.shields.io/badge/Public%20Repos-5-00c6ff?style=flat&logo=github" alt="repos" /><br/>
-<img src="https://komarev.com/ghpvc/?username=SHIVANK1503&label=Profile%20views&color=f107a3&style=flat" alt="views" />
+<img src="https://img.shields.io/github/stars/SHIVANK1503/RAG?style=flat&logo=github&label=RAG%20stars&color=f107a3" alt="stars" />
 </p>
 </td>
 </tr>
@@ -47,26 +47,29 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SHIVANK1503/Langchain">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHIVANK1503&repo=Langchain&theme=tokyonight&hide_border=true" alt="Langchain" />
-</a>
+<p><strong><a href="https://github.com/SHIVANK1503/Langchain">Langchain</a></strong></p>
+<p>This repository is all about LangChain and its components.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white" alt="LangChain" />
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SHIVANK1503/RAG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHIVANK1503&repo=RAG&theme=tokyonight&hide_border=true" alt="RAG" />
-</a>
+<p><strong><a href="https://github.com/SHIVANK1503/RAG">RAG</a></strong></p>
+<p>This repository is all about RAG and its components.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/RAG-7b2ff7?style=flat" alt="RAG" />
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/SHIVANK1503/PDF-summarizer-using-RAG">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHIVANK1503&repo=PDF-summarizer-using-RAG&theme=tokyonight&hide_border=true" alt="PDF summarizer using RAG" />
-</a>
+<p><strong><a href="https://github.com/SHIVANK1503/PDF-summarizer-using-RAG">PDF-summarizer-using-RAG</a></strong></p>
+<p>Summarize PDF documents using a retrieval augmented generation pipeline.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/RAG-7b2ff7?style=flat" alt="RAG" />
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SHIVANK1503/Travel_booking_app">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=SHIVANK1503&repo=Travel_booking_app&theme=tokyonight&hide_border=true" alt="Travel booking app" />
-</a>
+<p><strong><a href="https://github.com/SHIVANK1503/Travel_booking_app">Travel_booking_app</a></strong></p>
+<p>A travel booking application built with Python.</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
 </td>
 </tr>
 </table>
@@ -76,10 +79,10 @@
 <h2>Toolbox</h2>
 
 <p><sub>CORE &amp; DATA</sub></p>
-<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="python data stack" />
+<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="python" />
 
 <p><sub>BACKEND, CLOUD &amp; DATABASES</sub></p>
-<img src="https://skillicons.dev/icons?i=fastapi,aws,mysql,postgres,mongodb,docker,kubernetes,cicd&theme=dark" alt="backend cloud databases" />
+<img src="https://skillicons.dev/icons?i=fastapi,aws,mysql,postgres,mongodb,docker,kubernetes&theme=dark" alt="backend cloud databases" />
 
 <p><sub>AI FRAMEWORKS &amp; APPS</sub></p>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
@@ -98,12 +101,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=SHIVANK1503&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHIVANK1503&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="top languages" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHIVANK1503&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="activity graph" />
+<img src="https://ghchart.rshah.org/7b2ff7/SHIVANK1503" width="90%" alt="contribution chart" />
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
